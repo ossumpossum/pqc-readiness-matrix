@@ -1,9 +1,10 @@
 {
-  "note": "Committed manifest of entry ids so related_owasp_entries is validated against the real list rather than by a regex that cannot see a renumber. Ids only, no titles: a title nothing reads is a claim nothing checks. State on main as at 2026-10-30: nine entries are numbered, the QS02 slot is FREE following its merge into QS01 and QS03, and four candidate entries are still filed as QSxx_ with no number. QS01, QS03, QS05 and QS06 each have an open content PR, so every id here is provisional and needs one pass at v1.",
+  "note": "Committed manifest of entry ids so related_owasp_entries is validated against the real list rather than by a regex that cannot see a renumber. Ids only, no titles: a title nothing reads is a claim nothing checks. State on main as at 2026-12-13, after the post-vote renumbering in PR #63 (merged 2026-11-23): ten entries, QS01 to QS10, none filed as QSxx_. The renumber moved Insecure Migration and Hybrid Misuse from QS06 to QS03 and Vulnerable Signatures and Code Signing from QS03 to QS02; QS06 is now Hardware Crypto-Agility Failures. The project is in entry refinement (draft v0.3), so every id here is still provisional and needs one pass at v1.",
   "verified_against": "https://github.com/OWASP/quantum-security-project/tree/main/quantum-top-10",
-  "verified_on": "2026-10-30",
+  "verified_on": "2026-12-13",
   "entries": [
     { "id": "QS01" },
+    { "id": "QS02" },
     { "id": "QS03" },
     { "id": "QS04" },
     { "id": "QS05" },
